@@ -1,12 +1,12 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-03T07:04:47.290560+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-04T08:00:16.683569+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (34 Online, 4 Offline)
-- **Total Links Discovered Across Homepages:** 2573
-- **Sampled Links Audited with Chromium TLS:** 2171
-- **Verified Working Links:** 2016 (HTTP 200/203/301/302)
-- **Confirmed Broken Links (True 404/5xx):** 155
+- **Total Links Discovered Across Homepages:** 2585
+- **Sampled Links Audited with Chromium TLS:** 2137
+- **Verified Working Links:** 1986 (HTTP 200/203/301/302)
+- **Confirmed Broken Links (True 404/5xx):** 151
 
 ---
 
@@ -41,7 +41,7 @@
 | **Mee Seva (Andhra Pradesh)** | State | ❌ DOWN | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **21.0** |
 | **Mee Seva (Telangana)** | State | ✅ UP | 15 | 15 | 14 | 1 | 45/100 | 0/100 | **52.7** |
 | **Digital Gujarat** | State | ✅ UP | 49 | 49 | 48 | 1 | 42/100 | 60/100 | **69.8** |
-| **RTPS Bihar** | State | ✅ UP | 333 | 298 | 272 | 26 | 70/100 | 88/100 | **67.4** |
+| **RTPS Bihar** | State | ✅ UP | 333 | 252 | 231 | 21 | 70/100 | 88/100 | **70.6** |
 | **SARAL Haryana** | State | ✅ UP | 37 | 37 | 36 | 1 | 30/100 | 100/100 | **78.2** |
 | **Akshaya Kerala** | State | ✅ UP | 20 | 20 | 19 | 1 | 70/100 | 60/100 | **78.2** |
 | **Tamil Nadu e-Sevai** | State | ✅ UP | 38 | 36 | 29 | 7 | 36/100 | 60/100 | **63.2** |
@@ -51,7 +51,7 @@
 | **National Career Service** | Central | ✅ UP | 71 | 71 | 68 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 45 | 2 | 70/100 | 0/100 | **59.4** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
-| **Startup India** | Central | ✅ UP | 71 | 71 | 69 | 2 | 70/100 | 30/100 | **68.4** |
+| **Startup India** | Central | ✅ UP | 83 | 83 | 80 | 3 | 70/100 | 14/100 | **62.8** |
 
 ---
 
