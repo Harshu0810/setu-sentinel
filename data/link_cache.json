@@ -30718,5 +30718,41 @@
     "is_broken": false,
     "reason": "OK",
     "last_checked": 1796787244.144451
+  },
+  "https://www.incometax.gov.in/": {
+    "status_code": 403,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1796847594.580604
+  },
+  "https://www.incometax.gov.in/iec/foportal/#blocktabs-tax_payer_voices_statistics-2": {
+    "status_code": 403,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1796847594.580604
+  },
+  "https://www.incometax.gov.in/iec/foportal/#main-content": {
+    "status_code": 403,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1796847594.580604
+  },
+  "https://xn--p5b3cgab9b4be4e.xn--45brj9c/": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1796847665.6889293
+  },
+  "https://www.mygov.in/campaigns/republic-day-2027": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1796847665.6889293
+  },
+  "https://ncs.gov.in/assets/dashboards/district-wise-osi-dashboard.html": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1796848653.3215365
   }
 }
