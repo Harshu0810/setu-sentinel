@@ -1,12 +1,12 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-08T18:16:59.742420+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-09T03:53:00.693016+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (34 Online, 4 Offline)
-- **Total Links Discovered Across Homepages:** 2587
-- **Sampled Links Audited with Chromium TLS:** 2220
-- **Verified Working Links:** 2057 (HTTP 200/203/301/302)
-- **Confirmed Broken Links (True 404/5xx):** 163
+- **Total Links Discovered Across Homepages:** 2599
+- **Sampled Links Audited with Chromium TLS:** 2232
+- **Verified Working Links:** 2067 (HTTP 200/203/301/302)
+- **Confirmed Broken Links (True 404/5xx):** 165
 
 ---
 
@@ -17,7 +17,7 @@
 | **National Portal of India** | Central | ✅ UP | 64 | 64 | 64 | 0 | 70/100 | 0/100 | **61.0** |
 | **DigiLocker** | Central | ✅ UP | 47 | 47 | 47 | 0 | 70/100 | 0/100 | **61.0** |
 | **UMANG** | Central | ✅ UP | 27 | 27 | 27 | 0 | 70/100 | 0/100 | **61.0** |
-| **eCourts** | Judiciary | ✅ UP | 49 | 49 | 47 | 2 | 70/100 | 1/100 | **59.7** |
+| **eCourts** | Judiciary | ✅ UP | 49 | 49 | 46 | 3 | 70/100 | 1/100 | **58.9** |
 | **Income Tax e-Filing** | Central | ✅ UP | 113 | 113 | 113 | 0 | 70/100 | 0/100 | **61.0** |
 | **Passport Seva** | Central | ✅ UP | 7 | 7 | 7 | 0 | 70/100 | 0/100 | **61.0** |
 | **Rajasthan State Portal** | State | ✅ UP | 21 | 21 | 15 | 6 | 70/100 | 89/100 | **82.9** |
@@ -51,7 +51,7 @@
 | **National Career Service** | Central | ✅ UP | 71 | 71 | 68 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 45 | 2 | 70/100 | 0/100 | **59.4** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
-| **Startup India** | Central | ✅ UP | 71 | 71 | 69 | 2 | 70/100 | 30/100 | **68.4** |
+| **Startup India** | Central | ✅ UP | 83 | 83 | 80 | 3 | 70/100 | 30/100 | **67.6** |
 
 ---
 
