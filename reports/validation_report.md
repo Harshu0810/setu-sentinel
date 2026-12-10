@@ -1,12 +1,12 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-09T20:40:39.621322+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-10T14:16:26.441483+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (34 Online, 4 Offline)
-- **Total Links Discovered Across Homepages:** 2584
-- **Sampled Links Audited with Chromium TLS:** 2217
-- **Verified Working Links:** 2054 (HTTP 200/203/301/302)
-- **Confirmed Broken Links (True 404/5xx):** 163
+- **Total Links Discovered Across Homepages:** 2628
+- **Sampled Links Audited with Chromium TLS:** 2261
+- **Verified Working Links:** 2095 (HTTP 200/203/301/302)
+- **Confirmed Broken Links (True 404/5xx):** 166
 
 ---
 
@@ -18,14 +18,14 @@
 | **DigiLocker** | Central | ✅ UP | 47 | 47 | 47 | 0 | 70/100 | 0/100 | **61.0** |
 | **UMANG** | Central | ✅ UP | 27 | 27 | 27 | 0 | 70/100 | 0/100 | **61.0** |
 | **eCourts** | Judiciary | ✅ UP | 49 | 49 | 46 | 3 | 70/100 | 1/100 | **58.9** |
-| **Income Tax e-Filing** | Central | ✅ UP | 109 | 109 | 109 | 0 | 70/100 | 0/100 | **61.0** |
+| **Income Tax e-Filing** | Central | ✅ UP | 113 | 113 | 111 | 2 | 70/100 | 0/100 | **59.4** |
 | **Passport Seva** | Central | ✅ UP | 7 | 7 | 7 | 0 | 70/100 | 0/100 | **61.0** |
 | **Rajasthan State Portal** | State | ✅ UP | 21 | 21 | 15 | 6 | 70/100 | 89/100 | **82.9** |
 | **Rajasthan SSO** | State | ✅ UP | 8 | 8 | 8 | 0 | 70/100 | 0/100 | **61.0** |
 | **e-Mitra Rajasthan** | State | ✅ UP | 28 | 28 | 28 | 0 | 70/100 | 9/100 | **63.7** |
 | **Jan Soochna Portal** | State | ✅ UP | 19 | 19 | 19 | 0 | 70/100 | 43/100 | **73.9** |
-| **MyGov** | Central | ✅ UP | 218 | 218 | 214 | 4 | 70/100 | 0/100 | **57.8** |
-| **UIDAI (Aadhaar)** | Central | ✅ UP | 35 | 35 | 27 | 8 | 70/100 | 4/100 | **55.8** |
+| **MyGov** | Central | ✅ UP | 245 | 245 | 241 | 4 | 70/100 | 0/100 | **57.8** |
+| **UIDAI (Aadhaar)** | Central | ✅ UP | 35 | 35 | 27 | 8 | 70/100 | 0/100 | **54.6** |
 | **Jan Aadhaar Rajasthan** | State | ✅ UP | 89 | 89 | 83 | 6 | 70/100 | 0/100 | **56.2** |
 | **GeM (Govt e-Marketplace)** | Central | ✅ UP | 198 | 137 | 131 | 6 | 0/100 | 31/100 | **44.5** |
 | **RTU Kota** | Education | ✅ UP | 2 | 2 | 2 | 0 | 70/100 | 0/100 | **61.0** |
@@ -51,7 +51,7 @@
 | **National Career Service** | Central | ✅ UP | 72 | 72 | 69 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 45 | 2 | 70/100 | 4/100 | **60.6** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
-| **Startup India** | Central | ✅ UP | 71 | 71 | 69 | 2 | 70/100 | 30/100 | **68.4** |
+| **Startup India** | Central | ✅ UP | 84 | 84 | 81 | 3 | 70/100 | 14/100 | **62.8** |
 
 ---
 
