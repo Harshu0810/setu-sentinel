@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-16T17:15:28.784513+00:00",
+  "run_at": "2026-12-17T00:11:28.564799+00:00",
   "total_portals": 38,
   "portals": [
     {
@@ -14,21 +14,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 1467,
+        "response_ms": 1218,
         "total_links_found": 14,
         "total_links_audited": 14,
         "verified_working_links_count": 14,
         "verified_working_links": [
-          "https://www.myscheme.gov.in/search",
           "https://ddnews.gov.in/en/",
-          "https://www.india.gov.in/#",
-          "https://igod.gov.in/",
-          "https://cbpssubscriber.mygov.in/aff/9dlO5d9OlWeVIZCG",
-          "https://www.myscheme.gov.in/find-scheme",
+          "https://newsonair.gov.in/",
+          "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+          "https://www.india.gov.in/help",
           "https://www.investindia.gov.in/one-district-one-product",
+          "https://www.myscheme.gov.in/search",
+          "https://www.myscheme.gov.in/find-scheme",
+          "https://www.india.gov.in/#",
           "https://web.umang.gov.in/landing/services",
-          "https://www.india.gov.in/",
-          "https://www.myscheme.gov.in/"
+          "https://www.mygov.in/"
         ],
         "broken_links": 0,
         "broken_links_details": [],
@@ -80,21 +80,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 551,
+        "response_ms": 488,
         "total_links_found": 47,
         "total_links_audited": 47,
         "verified_working_links_count": 47,
         "verified_working_links": [
-          "https://www.digilocker.gov.in/web/dashboard/states",
-          "https://www.digilocker.gov.in/web/login",
-          "https://www.digilocker.gov.in/web/dashboard/issuers?state=Rajasthan",
-          "https://play.google.com/store/apps/details?id=com.digilocker.android&pli=1",
-          "https://digilocker.meripehchaan.gov.in/",
+          "https://www.digilocker.gov.in/web/dashboard/issuers?id=7",
+          "https://www.digilocker.gov.in/web/dashboard/issuers?state=Kerala",
+          "https://www.digilocker.gov.in/web/partners/introductions",
           "https://www.digilocker.gov.in/web/dashboard/issuers?state=Bihar",
-          "https://www.digilocker.gov.in/#",
-          "https://www.digilocker.gov.in/web/dashboard",
-          "https://www.digilocker.gov.in/web/about/faq",
-          "https://negd.gov.in/"
+          "https://www.digilocker.gov.in/web/partners/partner-faq",
+          "https://www.digilocker.gov.in/web/dashboard/issuers?id=30",
+          "https://www.digilocker.gov.in/web/dashboard/issuers?state=Karnataka",
+          "https://www.india.gov.in/",
+          "https://www.digilocker.gov.in/web/ecosystem",
+          "https://www.digilocker.gov.in/web/about/circulars"
         ],
         "broken_links": 0,
         "broken_links_details": [],
@@ -146,21 +146,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 1653,
+        "response_ms": 1507,
         "total_links_found": 28,
         "total_links_audited": 28,
         "verified_working_links_count": 28,
         "verified_working_links": [
-          "https://web.umang.gov.in/landing/partners",
-          "https://web.umang.gov.in/landing/accessibility",
-          "https://itunes.apple.com/in/app/umang/id1236448857?mt=8",
-          "https://beta-appstore.digitalindiacorporation.in/app-info/2509",
-          "https://wa.me/message/AYSQVLNCFQ35N1",
           "https://web.umang.gov.in/help/user-manual/list?index=1",
+          "https://web.umang.gov.in/landing/video_presentation",
+          "https://web.umang.gov.in/landing/digilocker",
           "https://web.umang.gov.in/web_new/login?redirect_to=namesteBharat",
-          "https://web.umang.gov.in/landing/dashboard",
           "https://web.umang.gov.in/landing/aboutus#contact-us",
-          "https://web.umang.gov.in/web_new/department?url=dept%2F145&dept_id=145&dept_name=National%20Consumer%20Helpline"
+          "https://web.umang.gov.in/web_new/department?url=dept%2F145&dept_id=145&dept_name=National%20Consumer%20Helpline",
+          "https://web.umang.gov.in/landing/partners",
+          "https://web.umang.gov.in/help/cancellation-refund-policy.htm",
+          "https://web.umang.gov.in/landing/services?stateId=20",
+          "https://web.umang.gov.in/landing/accessibility"
         ],
         "broken_links": 0,
         "broken_links_details": [],
@@ -212,21 +212,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 5463,
+        "response_ms": 3617,
         "total_links_found": 49,
         "total_links_audited": 49,
         "verified_working_links_count": 48,
         "verified_working_links": [
-          "https://justiceclock.ecourts.gov.in/",
-          "https://ecourts.gov.in/ecourts2.0/?p=about_us/contactus&app_token=",
-          "https://ecourts.gov.in/ecourts2.0//?p=about_us/highcourts",
-          "http://njdg.ecourts.gov.in/",
+          "https://vcourts.gov.in/",
+          "https://www.digitalindia.gov.in/?app_token=",
+          "https://njdg.ecourts.gov.in/njdg_v3/",
+          "https://ecourts.gov.in/ecourts2.0//?p=about_us/newsletter",
           "https://ecourts.gov.in/ecourts2.0//?p=about_us/webinfo",
-          "https://ecourts.gov.in/ecourts2.0//?p=about_us/copyright",
-          "https://ecourts.gov.in/ecourts2.0//?p=about_us/hyperlink",
-          "https://ecourts.gov.in/ecourts2.0//?p=about_us/knowledge_mgmt",
-          "https://ecourts.gov.in/ecourts2.0//?p=about_us/brochures",
-          "https://ecourts.gov.in/ecourts2.0//?p=dist_court"
+          "https://www.nic.in/?app_token=",
+          "http://www.digitalindia.gov.in/?app_token=",
+          "https://ecourts.gov.in/ecourts2.0//?p=about_us/privacy",
+          "https://njdg.ecourts.gov.in/hcnjdg_v2/",
+          "https://ecourts.gov.in/ecourts2.0//?p=about_us/disclaimer"
         ],
         "broken_links": 1,
         "broken_links_details": [
@@ -284,21 +284,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 2101,
+        "response_ms": 1919,
         "total_links_found": 114,
         "total_links_audited": 114,
         "verified_working_links_count": 113,
         "verified_working_links": [
-          "https://www.incometax.gov.in/iec/foportal/help/individual/return-applicable-1#returnsandforms",
-          "https://www.incometax.gov.in/iec/foportal/latest-news",
-          "http://www.incometax.gov.in/iec/foportal//latest-news#6fa6c138-2cca-433e-9a51-1df44a333116",
-          "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/eVerifyReturn-bl",
-          "https://www.incometax.gov.in/iec/foportal/help/company/return-applicable#taxdeductions",
-          "https://www.protean-tinpan.com/",
-          "https://www.incometax.gov.in/iec/foportal/contact-us",
+          "https://www.incometaxindia.gov.in/who-we-are",
+          "https://eportal.incometax.gov.in/iec/foservices/#/register-home",
+          "https://www.incometax.gov.in/iec/foportal/rbi-approved-banks",
+          "https://www.incometaxindia.gov.in/cbdt",
           "https://eportal.incometax.gov.in/iec/foservices/#/eriList",
-          "https://eportal.incometax.gov.in/iec/foservices/#/TaxCalc/calender",
-          "https://www.incometax.gov.in/iec/foportal/help/non-company/return-applicable#returnsandforms"
+          "https://www.incometax.gov.in/iec/foportal/help/company/return-applicable#taxslabs",
+          "https://www.incometax.gov.in/iec/foportal/help/non-company/return-applicable#taxslabs",
+          "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/eVerifyReturn-bl",
+          "https://www.incometax.gov.in/iec/foportal/help/partnership-firm-llp#taxslabs",
+          "https://www.incometax.gov.in/iec/foportal/downloads"
         ],
         "broken_links": 1,
         "broken_links_details": [
@@ -356,18 +356,18 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 3347,
+        "response_ms": 3333,
         "total_links_found": 7,
         "total_links_audited": 7,
         "verified_working_links_count": 7,
         "verified_working_links": [
-          "https://www.passportindia.gov.in/psp#MainContent",
+          "https://www.passportindia.gov.in/psp",
           "https://www.passportindia.gov.in/psp#",
+          "https://services1.passportindia.gov.in/forms/PreLogin",
           "https://www.passportindia.gov.in/psp/mPassportApp",
           "https://services1.passportindia.gov.in/forms/registration",
-          "https://www.passportindia.gov.in/psp",
-          "https://services1.passportindia.gov.in/forms/PreLogin",
-          "https://www.passportindia.gov.in/psp/TatkaalPassports"
+          "https://www.passportindia.gov.in/psp/TatkaalPassports",
+          "https://www.passportindia.gov.in/psp#MainContent"
         ],
         "broken_links": 0,
         "broken_links_details": [],
@@ -419,20 +419,20 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 3288,
+        "response_ms": 3093,
         "total_links_found": 21,
         "total_links_audited": 21,
         "verified_working_links_count": 15,
         "verified_working_links": [
-          "https://rajasthan.gov.in/#SkipContent",
+          "https://rajasthan.gov.in/jankalyan-category-and-entry-type/0/50/92",
+          "https://rajasthan.gov.in/pages/sitemap",
+          "https://rajasthan.gov.in/pages/website-policies",
           "https://rajasthan.gov.in/jankalyan-category-and-entry-type/0/51/88",
-          "https://rajasthan.gov.in/pages/state-scheme-dashboard",
+          "https://www.ux4g.gov.in/contact",
           "https://www.facebook.com/RajCMO/",
           "https://rajasthan.gov.in/pages/government-order/images/409/43/2979",
-          "https://rajasthan.gov.in/jankalyan-category-and-entry-type/0/50/92",
-          "https://rajasthan.gov.in/pages/grid-data/0/17",
-          "https://twitter.com/RajCMO",
-          "https://rajasthan.gov.in/pages/sitemap",
+          "https://sso.rajasthan.gov.in/signin",
+          "https://rajasthan.gov.in/",
           "https://rajasthan.gov.in/jankalyan-category-and-entry-type/0/50/89"
         ],
         "broken_links": 6,
@@ -443,7 +443,17 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://emitra.rajasthan.gov.in/emitra/report/guideline",
+            "url": "https://www.data.gov.in/_nuxt/videos/OGD%202%20How%20to%20Use%20Datasets%20APIs.241b6ff.mp4",
+            "status_code": 503,
+            "reason": "HTTP 503"
+          },
+          {
+            "url": "https://sampark.rajasthan.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://eproc.rajasthan.gov.in/nicgep/app",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -453,17 +463,7 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://www.data.gov.in/_nuxt/videos/OGD%202%20How%20to%20Use%20Datasets%20APIs.241b6ff.mp4",
-            "status_code": 503,
-            "reason": "HTTP 503"
-          },
-          {
-            "url": "https://eproc.rajasthan.gov.in/nicgep/app",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://sampark.rajasthan.gov.in/",
+            "url": "https://emitra.rajasthan.gov.in/emitra/report/guideline",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           }
@@ -516,19 +516,19 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 1765,
+        "response_ms": 2030,
         "total_links_found": 8,
         "total_links_audited": 8,
         "verified_working_links_count": 8,
         "verified_working_links": [
-          "https://sso.rajasthan.gov.in/register",
-          "https://onelink.to/mshz7g",
-          "https://sso.rajasthan.gov.in/passwordpolicy",
           "https://sso.rajasthan.gov.in/",
-          "https://sso.rajasthan.gov.in/sitemap",
+          "https://onelink.to/mshz7g",
           "https://sso.rajasthan.gov.in/policies",
           "https://www.bis.gov.in/",
-          "https://sso.rajasthan.gov.in/signin"
+          "https://sso.rajasthan.gov.in/signin",
+          "https://sso.rajasthan.gov.in/passwordpolicy",
+          "https://sso.rajasthan.gov.in/sitemap",
+          "https://sso.rajasthan.gov.in/register"
         ],
         "broken_links": 0,
         "broken_links_details": [],
@@ -713,21 +713,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 599,
+        "response_ms": 2576,
         "total_links_found": 240,
         "total_links_audited": 240,
         "verified_working_links_count": 238,
         "verified_working_links": [
-          "https://quiz.mygov.in/quiz/quiz-on-industrial-rd-for-viksit-bharat-2047",
-          "https://www.mygov.in/feedback",
-          "https://jharkhand.mygov.in/",
-          "https://odisha.mygov.in/",
-          "https://www.mygov.in/skills",
-          "https://www.mygov.in/#trending-section",
-          "https://chhattisgarh.mygov.in/",
+          "https://quiz.mygov.in/quiz/quiz-on-building-a-clean-sport-nation",
+          "https://secure.mygov.in/user/login",
           "https://www.mygov.in/#prime-section",
-          "https://www.mygov.in/simple-page/associate-mygov",
-          "https://www.mygov.in/task/meri-kahani-aur-mera-gantantra-reel-making-competition-2027"
+          "https://karnataka.mygov.in/",
+          "https://www.instagram.com/reel/DgaVPIWE3DO/",
+          "https://www.facebook.com/share.php?u=https%3A%2F%2Fblog.mygov.in%2Fwinner-announcement-for-the-national-consumer-iq-quiz-2026",
+          "https://www.mygov.in/campaigns/",
+          "https://www.mygov.in/podcast/scientific-cultivation-potatoes-dr-r-b-verma",
+          "https://www.pmindia.gov.in/en/news_updates/pms-address-in-the-139th-episode-of-mann-ki-baat/",
+          "https://www.mygov.in/home/poll/"
         ],
         "broken_links": 2,
         "broken_links_details": [
@@ -790,34 +790,24 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 1842,
+        "response_ms": 1678,
         "total_links_found": 35,
         "total_links_audited": 35,
         "verified_working_links_count": 27,
         "verified_working_links": [
-          "https://www.linkedin.com/company/unique-identification-authority-of-india-uidai-",
-          "https://uidai.gov.in/hi/updating-data-on-aadhaar",
-          "https://uidai.gov.in/hi/website-policies",
-          "https://uidai.gov.in/hi/circulars",
+          "https://uidai.gov.in/hi/about-uidai",
+          "https://uidai.gov.in/hi",
+          "https://x.com/UIDAI",
+          "https://uidai.gov.in/hi/how-to-videos",
+          "https://www.instagram.com/aadhaar_official/?hl=en",
           "https://uidai.gov.in/hi/ovse",
-          "https://uidai.gov.in/hi/documents",
-          "https://play.google.com/store/apps/details?id=in.gov.uidai.pehchaan&hl=en",
-          "https://www.youtube.com/user/AadhaarUID",
-          "https://bhuvan-app3.nrsc.gov.in/aadhaar/",
-          "https://uidai.gov.in/hi/enrolment-and-updates"
+          "https://apps.apple.com/in/app/aadhaar/id6744029871",
+          "https://www.linkedin.com/company/unique-identification-authority-of-india-uidai-",
+          "https://uidai.gov.in/hi/circulars",
+          "https://www.youtube.com/user/AadhaarUID"
         ],
         "broken_links": 8,
         "broken_links_details": [
-          {
-            "url": "https://myaadhaarbeta.uidai.gov.in/pvc/en",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://myaadhaarbeta.uidai.gov.in/genericGenerateOrRetrieveVID/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
           {
             "url": "https://career.uidai.gov.in/",
             "status_code": 0,
@@ -829,7 +819,7 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://myaadhaarbeta.uidai.gov.in/CheckAadhaarStatus/en",
+            "url": "https://myaadhaarbeta.uidai.gov.in/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -839,12 +829,22 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://myaadhaarbeta.uidai.gov.in/",
+            "url": "https://myaadhaarbeta.uidai.gov.in/CheckAadhaarStatus/en",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
           {
             "url": "https://myaadhaarbeta.uidai.gov.in/genricDownloadAadhaar/en",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://myaadhaarbeta.uidai.gov.in/genericGenerateOrRetrieveVID/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://myaadhaarbeta.uidai.gov.in/pvc/en",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           }
@@ -1176,7 +1176,7 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 184,
+        "response_ms": 166,
         "total_links_found": 2,
         "total_links_audited": 2,
         "verified_working_links_count": 2,
@@ -1277,21 +1277,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 1866,
+        "response_ms": 1719,
         "total_links_found": 13,
         "total_links_audited": 13,
         "verified_working_links_count": 13,
         "verified_working_links": [
-          "https://www.gst.gov.in/help/refund",
-          "https://www.gst.gov.in/help/enrollmentwithgst",
-          "https://www.gst.gov.in/#",
           "https://www.gst.gov.in/help/returns",
-          "https://www.youtube.com/channel/UCFYpOk92qurlO5t-Z_y-bOQ",
-          "https://www.gst.gov.in/help/demandRecovery",
+          "https://www.gst.gov.in/",
+          "https://www.gst.gov.in/#",
+          "https://www.gst.gov.in/help/offlineutility",
           "https://reg.gst.gov.in/registration/msr",
-          "https://services.gst.gov.in/services/advisory/advisoryandreleases",
-          "https://selfservice.gstsystem.in/",
-          "https://www.gst.gov.in/help/offlineutility"
+          "https://www.youtube.com/channel/UCFYpOk92qurlO5t-Z_y-bOQ",
+          "https://reg.gst.gov.in/registration",
+          "https://www.gst.gov.in/help/demandRecovery",
+          "https://www.gst.gov.in/help/refund",
+          "https://www.gst.gov.in/help/appeal"
         ],
         "broken_links": 0,
         "broken_links_details": [],
@@ -1386,76 +1386,26 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 2561,
+        "response_ms": 3631,
         "total_links_found": 156,
         "total_links_audited": 156,
         "verified_working_links_count": 120,
         "verified_working_links": [
-          "https://parivahan.gov.in/en/content/permit-related-services",
-          "https://parivahan.gov.in/en/press-coverage/2021/november",
-          "https://parivahan.gov.in/en/content/permanent-license",
-          "https://services.parivahan.gov.in/ntr/#/",
-          "https://parivahan.gov.in/content/privacy-policy",
-          "https://parivahan.gov.in/en/content/hp-endorsement",
+          "https://parivahan.gov.in/en/content/manual",
+          "https://parivahan.gov.in/content/content-policies",
+          "https://parivahan.gov.in/en/content/addition-class",
+          "https://parivahan.gov.in/en/content/license-registration-details-page",
           "https://parivahan.gov.in/en/content/other-services-page",
-          "https://parivahan.gov.in/en/press-coverage/2020/october",
-          "https://parivahan.gov.in/en/press-coverage/2020/august",
-          "https://parivahan.gov.in/en/press-coverage/2018/september"
+          "https://www.nic.in/",
+          "https://parivahan.gov.in/en/content/renewal-of-rc",
+          "https://parivahan.gov.in/en/calendar",
+          "https://parivahan.gov.in/en/content/registration-display",
+          "https://services.parivahan.gov.in/ntr/#/"
         ],
         "broken_links": 36,
         "broken_links_details": [
           {
-            "url": "https://gem.gov.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://nmba.dosje.gov.in/",
-            "status_code": 500,
-            "reason": "HTTP 500"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/cngmaker/vahan/welcome.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://parivahan.gov.in/en/high-contrast/enable?destination=/en/node",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://echallan.parivahan.gov.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://fancy.parivahan.gov.in/fancy/faces/public/login.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vahan4dashboard/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/aitp/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "http://nextmile.gov.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://puc.parivahan.gov.in/puc/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://nextmile.gov.in/",
+            "url": "https://vahan.parivahan.gov.in/AFMS/#/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -1465,27 +1415,7 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://vahan.parivahan.gov.in/vahantc/vahan/ui/welcome.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/sldmaker/vahan/dashboard.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vscrap.parivahan.gov.in/vehiclescrap/vahan/welcome.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://echallan.parivahan.gov.in/echallanreport/#/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/npermit/",
+            "url": "https://gem.gov.in/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -1495,77 +1425,7 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://vahan.parivahan.gov.in/vahanbacklog/vahan/ui/login/login.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/makermodel/vahan/dashboard.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/AFMS/#/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/tcreports/tcreports/ui/login/login.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/fancy/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://data.gov.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://parivahan.gov.in/en/high-contrast/disable?destination=/en/node",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vltdmaker/vahan/welcome.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vahan/vahan/ui/login/login.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vltdmaker/vahan/dashboard.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vehiclerecall/vahan/welcome.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vahangreensewa/vahan/welcome.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/paidnrservices/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/mobileupdate/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://puc.parivahan.gov.in/puccdashboard/",
+            "url": "https://vahan.parivahan.gov.in/sldmaker/vahan/dashboard.xhtml",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -1575,12 +1435,152 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://vahan.parivahan.gov.in/makermodel/vahan/welcome.xhtml",
+            "url": "https://vscrap.parivahan.gov.in/vehiclescrap/vahan/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vltdmaker/vahan/dashboard.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://puc.parivahan.gov.in/puccdashboard/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://echallan.parivahan.gov.in/echallanreport/#/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://parivahan.gov.in/en/high-contrast/enable?destination=/en/node",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/npermit/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/aitp/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/cngmaker/vahan/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://data.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/paidnrservices/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://nextmile.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/tcreports/tcreports/ui/login/login.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vltdmaker/vahan/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://puc.parivahan.gov.in/puc/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
           {
             "url": "https://vahan.parivahan.gov.in/sldmaker/vahan/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://parivahan.gov.in/en/high-contrast/disable?destination=/en/node",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://nmba.dosje.gov.in/",
+            "status_code": 500,
+            "reason": "HTTP 500"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahan/vahan/ui/login/login.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahangreensewa/vahan/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://echallan.parivahan.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/makermodel/vahan/dashboard.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahanbacklog/vahan/ui/login/login.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vehiclerecall/vahan/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/mobileupdate/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://fancy.parivahan.gov.in/fancy/faces/public/login.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "http://nextmile.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahan4dashboard/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/makermodel/vahan/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/fancy/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahantc/vahan/ui/welcome.xhtml",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           }
@@ -2423,23 +2423,23 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 7275,
+        "response_ms": 7566,
         "total_links_found": 333,
-        "total_links_audited": 319,
-        "verified_working_links_count": 292,
+        "total_links_audited": 333,
+        "verified_working_links_count": 305,
         "verified_working_links": [
-          "https://serviceonline.bihar.gov.in/#eng_collapseOneFourM",
-          "https://serviceonline.bihar.gov.in/#collapseSixTenM",
-          "https://serviceonline.bihar.gov.in/#collapseSavdhani",
-          "https://serviceonline.bihar.gov.in/#collapseHelTwo",
-          "https://qrgo.page.link/MNu9H",
-          "https://serviceonline.bihar.gov.in/#collapseOneFive",
-          "https://serviceonline.bihar.gov.in/#collapseEnergyTwo",
-          "https://serviceonline.bihar.gov.in/#eng_collapseFooOne",
-          "https://serviceonline.bihar.gov.in/#collapseTwentynineM",
-          "https://sbpdcl.co.in/frmLTHTNewConnection.aspx"
+          "https://serviceonline.bihar.gov.in/#collapseSixMo",
+          "https://qrgo.page.link/53s2s",
+          "https://serviceonline.bihar.gov.in/#collapseEnergyM",
+          "https://serviceonline.bihar.gov.in/#eng_collapseOneFour",
+          "https://serviceonline.bihar.gov.in/#collapseTwentysix1",
+          "https://anydesk.com/remote-desktop",
+          "https://serviceonline.bihar.gov.in/#collapseEleven",
+          "https://nibandhan.bihar.gov.in/WelcomeUser",
+          "https://serviceonline.bihar.gov.in/#eng_collapseTwentyfour",
+          "https://serviceonline.bihar.gov.in/#eng_collapseExciseM"
         ],
-        "broken_links": 27,
+        "broken_links": 28,
         "broken_links_details": [
           {
             "url": "https://vahan.parivahan.gov.in/cngmaker/vahan/welcome.xhtml",
@@ -2447,19 +2447,64 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "http://bhumijankari.bihar.gov.in/Admin/MVR/MVRParameter.aspx",
+            "url": "https://ndal-alis.gov.in/armslicence/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://dc.crsorgi.gov.in/crs/Auth/general-public",
+            "url": "https://swcs.bihar.gov.in/knye",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://vahan.parivahan.gov.in/npermit/",
+            "url": "https://serviceonline.bihar.gov.in/RtpsReportView/",
+            "status_code": 404,
+            "reason": "HTTP 404"
+          },
+          {
+            "url": "http://rconline.bihar.gov.in/",
+            "status_code": 503,
+            "reason": "HTTP 503"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://pmjay.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahan/vahan/ui/login/login.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://echallan.parivahan.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://bocw.bihar.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/vahantc/vahan/ui/welcome.xhtml",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://nibandhan.bihar.gov.in/Marriage/OnlineLoginMarriage.aspx",
+            "status_code": 404,
+            "reason": "HTTP 404"
+          },
+          {
+            "url": "http://parimarjan.bihar.gov.in/biharBhumireport/frm_LPC_StatusNew",
+            "status_code": 404,
+            "reason": "HTTP 404"
           },
           {
             "url": "http://epds.bihar.gov.in/SearchByRCID.aspx",
@@ -2472,7 +2517,7 @@
             "reason": "HTTP 404"
           },
           {
-            "url": "https://vahan.parivahan.gov.in/fancy/faces/public/login.xhtml",
+            "url": "https://vahan.parivahan.gov.in/puc/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -2482,77 +2527,12 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/statevalidation/homepage.xhtml",
+            "url": "https://vahan.parivahan.gov.in/npermit/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "http://sirflrd.bih.nic.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "http://servicereport.nic.in:8080/lrd/Verification.jsp",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vahan/vahan/ui/login/login.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://pmjay.gov.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "http://parimarjan.bihar.gov.in/biharBhumireport/frm_LPC_StatusNew",
-            "status_code": 404,
-            "reason": "HTTP 404"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/usermgmt/login.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://ndal-alis.gov.in/armslicence/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://play.google.com/store/apps/details?id=com.org.ep.serviceplusapp",
-            "status_code": 404,
-            "reason": "HTTP 404"
-          },
-          {
-            "url": "https://serviceonline.bihar.gov.in/RtpsReportView/",
-            "status_code": 404,
-            "reason": "HTTP 404"
-          },
-          {
-            "url": "https://swcs.bihar.gov.in/knye",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://echallan.parivahan.gov.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "http://servicereport.nic.in/lrd/Verification.jsp",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://vahan.parivahan.gov.in/vahantc/vahan/ui/welcome.xhtml",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
-          },
-          {
-            "url": "https://bocw.bihar.gov.in/",
+            "url": "https://vahan.parivahan.gov.in/fancy/faces/public/login.xhtml",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -2562,19 +2542,44 @@
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "http://rconline.bihar.gov.in/",
-            "status_code": 503,
-            "reason": "HTTP 503"
+            "url": "https://play.google.com/store/apps/details?id=com.org.ep.serviceplusapp",
+            "status_code": 404,
+            "reason": "HTTP 404"
           },
           {
-            "url": "https://vahan.parivahan.gov.in/puc/",
+            "url": "https://vahan.parivahan.gov.in/vahanservice/vahan/ui/usermgmt/login.xhtml",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://nibandhan.bihar.gov.in/Marriage/OnlineLoginMarriage.aspx",
-            "status_code": 404,
-            "reason": "HTTP 404"
+            "url": "https://dc.crsorgi.gov.in/crs/Auth/general-public",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "http://servicereport.nic.in:8080/lrd/Verification.jsp",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "http://sirflrd.bih.nic.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "http://servicereport.nic.in/lrd/Verification.jsp",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "http://bhumijankari.bihar.gov.in/Admin/MVR/MVRParameter.aspx",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://vahan.parivahan.gov.in/checkpost/faces/login.xhtml?faces-redirect=true#",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
           }
         ],
         "broken_forms": 0,
@@ -3059,7 +3064,7 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 1809,
+        "response_ms": 2063,
         "total_links_found": 1,
         "total_links_audited": 1,
         "verified_working_links_count": 1,
@@ -3114,31 +3119,36 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 3994,
+        "response_ms": 2803,
         "total_links_found": 49,
         "total_links_audited": 49,
         "verified_working_links_count": 45,
         "verified_working_links": [
-          "https://scholarships.gov.in/copyright-policy",
-          "https://scholarships.gov.in/studentFAQs",
-          "https://nsp.gov.in/dashboard/",
+          "https://www.swavlambancard.gov.in/login",
+          "https://scholarships.gov.in/onlineSanctionedList",
           "https://scholarships.gov.in/siteMap",
-          "https://nsp.gov.in/institutekyciver",
-          "https://scholarships.gov.in/scholarshipEligibility",
-          "https://scholarships.gov.in/InstituteFAQs",
-          "https://scholarships.gov.in/nodelOfficerDetails",
+          "https://scholarships.gov.in/nsphelpdesk",
+          "https://nsp.gov.in/grievanceregistration/",
+          "https://dcf.aishe.nic.in/aishenew/#/requestAddInstitute",
+          "https://play.google.com/store/apps/details?id=in.gov.scholarships.nspotr&pli=1",
+          "https://scholarships.gov.in/home",
           "https://youtu.be/gjPkUF23UTg?si=8Y5qJofbSLeGVG4m",
-          "https://scholarships.gov.in/officer-announcements"
+          "https://nsp.gov.in/"
         ],
         "broken_links": 4,
         "broken_links_details": [
           {
-            "url": "https://pfms.nic.in/SitePages/KnowYourPayment_Dw_NewNew.aspx",
+            "url": "https://locator.csccloud.in/",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
           {
-            "url": "https://locator.csccloud.in/",
+            "url": "https://myaadhaar.uidai.gov.in/",
+            "status_code": 0,
+            "reason": "Unreachable / Timeout"
+          },
+          {
+            "url": "https://pfms.nic.in/SitePages/KnowYourPayment_Dw_NewNew.aspx",
             "status_code": 0,
             "reason": "Unreachable / Timeout"
           },
@@ -3146,11 +3156,6 @@
             "url": "https://uidai.gov.in/en/contact-support/have-any-question/1012-english-uk/faqs/aadhaar-online-services/aadhaar-lock-unlock.html",
             "status_code": 404,
             "reason": "HTTP 404"
-          },
-          {
-            "url": "https://myaadhaar.uidai.gov.in/",
-            "status_code": 0,
-            "reason": "Unreachable / Timeout"
           }
         ],
         "broken_forms": 0,
@@ -3201,21 +3206,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 5984,
+        "response_ms": 6077,
         "total_links_found": 72,
         "total_links_audited": 72,
         "verified_working_links_count": 69,
         "verified_working_links": [
-          "https://ncs.gov.in/job-listing?functionalAreas=IT%20and%20ITES,Telecom,IT%20Support%20%26%20BPO",
-          "https://apps.apple.com/in/app/national-career-service-ncs/id6759326457",
-          "https://ncs.gov.in/job-listing?functionalAreas=BFSI",
-          "https://ncs.gov.in/career-counsellors",
-          "https://ncs.gov.in/mentoring-center",
-          "https://da.ncs.gov.in/",
+          "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551617657.pdf",
+          "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf",
+          "https://x.com/NCSIndia/status/1859590085831950502",
+          "https://ncs.gov.in/job-listing?exServicemanPreferred=true",
+          "https://ncs.gov.in/internationalResources",
           "https://ncs.gov.in/latest-update",
-          "https://ncs.gov.in/about-ncsc-da",
-          "https://ncs.gov.in/career-center",
-          "https://www.facebook.com/NationalCareerService/"
+          "https://ncs.gov.in/about-us",
+          "https://apps.apple.com/in/app/national-career-service-ncs/id6759326457",
+          "https://emigrate.gov.in/#/emigrate/emigrant/list-of-active-ra",
+          "https://ncs.gov.in/#"
         ],
         "broken_links": 3,
         "broken_links_details": [
@@ -3250,15 +3255,15 @@
       },
       "translation": {
         "language": "hi",
-        "score": 0,
-        "devanagari_ratio_pct": 0.0,
-        "switcher_found": false,
-        "switcher_type": "None",
-        "status": "no_language_switcher_found",
+        "score": 30,
+        "devanagari_ratio_pct": 1.7,
+        "switcher_found": true,
+        "switcher_type": "Native Multilingual Portal",
+        "status": "native_multilingual_detected",
         "regional_breakdown": {
           "nav_pct": 0.0,
           "headings_pct": 0.0,
-          "body_pct": 0.0
+          "body_pct": 2.3
         },
         "quality_breakdown": {
           "fluency_score": 0,
@@ -3269,7 +3274,7 @@
           "Insufficient Devanagari script content (<5% script ratio)"
         ]
       },
-      "composite_score": 58.6
+      "composite_score": 67.6
     },
     {
       "name": "Swachh Bharat Mission",
@@ -3283,21 +3288,21 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 4909,
+        "response_ms": 4521,
         "total_links_found": 47,
         "total_links_audited": 47,
         "verified_working_links_count": 46,
         "verified_working_links": [
-          "https://sbm.gov.in/sbmphase2/SBM_PhaseII_StateFactSheet.aspx",
           "https://www.youtube.com/@SwachhBharatMissionGramin",
-          "https://gobardhan.sbm.gov.in/",
-          "https://ejalshakti.gov.in/iwc_2026",
-          "https://swachhbharatmission.ddws.gov.in/technical-notes",
-          "https://swachhbharatmission.ddws.gov.in/studies-and-surveys",
-          "https://sbm.gov.in/sbmgdashboard/statesdashboard.aspx",
-          "https://swachhbharatmission.ddws.gov.in/#",
-          "https://swachhbharatmission.ddws.gov.in/screenreader",
-          "https://swachhbharatmission.ddws.gov.in/accessibility-statement"
+          "https://x.com/swachhbharat",
+          "https://swachhbharatmission.ddws.gov.in/swachhata-samachar",
+          "https://sbm.gov.in/sbmphase2/Secure/Entry/UserMenu.aspx",
+          "https://swachhbharatmission.ddws.gov.in/faq",
+          "https://sbm.gov.in/sbm_dbt/secure/login.aspx",
+          "https://whatsapp.com/channel/0029Vb2r0pw0G0Xbrwoafq3T/116",
+          "https://validator.w3.org/check?uri=referer",
+          "https://india.gov.in/hi",
+          "https://swachhbharatmission.ddws.gov.in/help"
         ],
         "broken_links": 1,
         "broken_links_details": [
@@ -3355,7 +3360,7 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 290,
+        "response_ms": 341,
         "total_links_found": 0,
         "total_links_audited": 0,
         "verified_working_links_count": 0,
@@ -3398,31 +3403,31 @@
       ],
       "uptime": {
         "status": "up",
-        "response_ms": 6180,
+        "response_ms": 3941,
         "total_links_found": 72,
         "total_links_audited": 72,
         "verified_working_links_count": 70,
         "verified_working_links": [
-          "https://www.startupindia.gov.in/content/sih/en/search.html?roles=Incubator&page=0",
-          "https://www.startupindia.gov.in/content/sih/en/about_us/faqs.html",
-          "https://www.startupindia.gov.in/content/sih/en/tejas.html",
-          "https://www.startupindia.gov.in/content/sih/en/my-connections.html",
-          "https://www.startupindia.gov.in/content/sih/en/startupindia-mybharat.html",
-          "https://www.startupindia.gov.in/content/sih/en/nsa-landing.html",
+          "https://www.startupindia.gov.in/content/sih/en/about_us/contact-us.html",
           "https://twitter.com/startupindia?lang=en",
-          "https://investorconnect.startupindia.gov.in/%20",
-          "https://www.startupindia.gov.in/",
-          "https://www.startupindia.gov.in/content/sih/en/credit-guarantee-scheme-for-startups.html"
+          "https://www.startupindia.gov.in/content/sih/en/startupgov/startup_recognition_page.html",
+          "https://www.startupindia.gov.in/content/sih/en/about-startup-india-initiative.html",
+          "https://www.startupindia.gov.in/content/sih/en/reources/market-research.html",
+          "https://www.startupindia.gov.in/content/sih/en/international.html",
+          "https://www.startupindia.gov.in/content/sih/en/i-stem.html",
+          "https://www.startupindia.gov.in/content/sih/en/incubator-schemes.html",
+          "https://www.startupindia.gov.in/content/sih/en/intellectual-property-rights.html",
+          "https://www.startupindia.gov.in/content/sih/en/reources/online-courses.html"
         ],
         "broken_links": 2,
         "broken_links_details": [
           {
-            "url": "https://www.startupindia.gov.in/content/sih/en/forum.html#",
+            "url": "https://www.startupindia.gov.in/content/sih/en/_tel_1800115565",
             "status_code": 404,
             "reason": "HTTP 404"
           },
           {
-            "url": "https://www.startupindia.gov.in/content/sih/en/_tel_1800115565",
+            "url": "https://www.startupindia.gov.in/content/sih/en/forum.html#",
             "status_code": 404,
             "reason": "HTTP 404"
           }
