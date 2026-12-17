@@ -405,7 +405,7 @@
     "status_code": 200,
     "is_broken": false,
     "reason": "OK",
-    "last_checked": 1785738277.88983
+    "last_checked": 1797511253.94307
   },
   "https://www.india.gov.in/": {
     "status_code": 200,
@@ -31156,5 +31156,53 @@
     "is_broken": false,
     "reason": "OK",
     "last_checked": 1797440131.7431495
+  },
+  "https://www.facebook.com/OfficialDigiLocker": {
+    "status_code": 400,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
+  },
+  "https://www.youtube.com/channel/UCHVbXM4OexDUKyGBtdvmfmg": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
+  },
+  "https://www.digilocker.gov.in/#main-content": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
+  },
+  "https://x.com/digilocker_ind": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
+  },
+  "https://www.instagram.com/officialdigilocker/": {
+    "status_code": 429,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
+  },
+  "https://www.digilocker.gov.in/web/dashboard#category": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
+  },
+  "https://www.linkedin.com/company/digitallocker/": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
+  },
+  "https://www.digilocker.gov.in/web/international-engagement": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1797511253.94307
   }
 }
