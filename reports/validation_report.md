@@ -1,12 +1,12 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-20T04:59:51.246239+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-20T12:08:32.027299+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (34 Online, 4 Offline)
-- **Total Links Discovered Across Homepages:** 2580
-- **Sampled Links Audited with Chromium TLS:** 2211
-- **Verified Working Links:** 2052 (HTTP 200/203/301/302)
-- **Confirmed Broken Links (True 404/5xx):** 159
+- **Total Links Discovered Across Homepages:** 2568
+- **Sampled Links Audited with Chromium TLS:** 2201
+- **Verified Working Links:** 2043 (HTTP 200/203/301/302)
+- **Confirmed Broken Links (True 404/5xx):** 158
 
 ---
 
@@ -32,7 +32,7 @@
 | **Ayushman Bharat (PM-JAY)** | Central | ❌ DOWN | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **21.0** |
 | **GST Portal** | Central | ✅ UP | 13 | 13 | 13 | 0 | 70/100 | 0/100 | **61.0** |
 | **EPFO Unified Portal** | Central | ❌ DOWN | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **21.0** |
-| **Parivahan Sewa** | Central | ✅ UP | 156 | 154 | 118 | 36 | 70/100 | 95/100 | **69.5** |
+| **Parivahan Sewa** | Central | ✅ UP | 156 | 156 | 120 | 36 | 70/100 | 95/100 | **69.5** |
 | **Rajasthan Sampark** | State | ✅ UP | 7 | 7 | 6 | 1 | 70/100 | 100/100 | **90.2** |
 | **Gujarat State Portal** | State | ✅ UP | 140 | 140 | 140 | 0 | 70/100 | 0/100 | **61.0** |
 | **Aaple Sarkar Maharashtra** | State | ❌ DOWN | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **21.0** |
@@ -47,11 +47,11 @@
 | **Tamil Nadu e-Sevai** | State | ✅ UP | 38 | 36 | 29 | 7 | 36/100 | 60/100 | **63.2** |
 | **MP e-District** | State | ✅ UP | 441 | 137 | 134 | 3 | 0/100 | 100/100 | **67.6** |
 | **e-Shram** | Central | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 32/100 | **70.6** |
-| **National Scholarship Portal** | Central | ✅ UP | 49 | 49 | 45 | 4 | 70/100 | 1/100 | **58.1** |
-| **National Career Service** | Central | ✅ UP | 72 | 72 | 69 | 3 | 70/100 | 30/100 | **67.6** |
+| **National Scholarship Portal** | Central | ✅ UP | 49 | 49 | 45 | 4 | 70/100 | 0/100 | **57.8** |
+| **National Career Service** | Central | ✅ UP | 72 | 72 | 69 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 46 | 1 | 70/100 | 0/100 | **60.2** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
-| **Startup India** | Central | ✅ UP | 84 | 84 | 81 | 3 | 70/100 | 30/100 | **67.6** |
+| **Startup India** | Central | ✅ UP | 72 | 72 | 70 | 2 | 70/100 | 30/100 | **68.4** |
 
 ---
 
