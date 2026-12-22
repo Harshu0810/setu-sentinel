@@ -1,11 +1,11 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-22T14:07:41.685458+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-22T23:09:32.881573+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (34 Online, 4 Offline)
-- **Total Links Discovered Across Homepages:** 2550
-- **Sampled Links Audited with Chromium TLS:** 2183
-- **Verified Working Links:** 2028 (HTTP 200/203/301/302)
+- **Total Links Discovered Across Homepages:** 2523
+- **Sampled Links Audited with Chromium TLS:** 2156
+- **Verified Working Links:** 2001 (HTTP 200/203/301/302)
 - **Confirmed Broken Links (True 404/5xx):** 155
 
 ---
@@ -24,7 +24,7 @@
 | **Rajasthan SSO** | State | ✅ UP | 8 | 8 | 8 | 0 | 70/100 | 0/100 | **61.0** |
 | **e-Mitra Rajasthan** | State | ✅ UP | 28 | 28 | 28 | 0 | 70/100 | 9/100 | **63.7** |
 | **Jan Soochna Portal** | State | ✅ UP | 19 | 19 | 19 | 0 | 70/100 | 43/100 | **73.9** |
-| **MyGov** | Central | ✅ UP | 245 | 245 | 244 | 1 | 70/100 | 0/100 | **60.2** |
+| **MyGov** | Central | ✅ UP | 218 | 218 | 217 | 1 | 70/100 | 0/100 | **60.2** |
 | **UIDAI (Aadhaar)** | Central | ✅ UP | 35 | 35 | 27 | 8 | 70/100 | 0/100 | **54.6** |
 | **Jan Aadhaar Rajasthan** | State | ✅ UP | 89 | 89 | 83 | 6 | 70/100 | 0/100 | **56.2** |
 | **GeM (Govt e-Marketplace)** | Central | ✅ UP | 198 | 137 | 131 | 6 | 0/100 | 31/100 | **44.5** |
