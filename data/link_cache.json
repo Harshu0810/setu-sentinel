@@ -31486,5 +31486,11 @@
     "is_broken": false,
     "reason": "OK",
     "last_checked": 1798205057.2719336
+  },
+  "https://ncs.gov.in/yp-registration": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798239460.2186668
   }
 }
