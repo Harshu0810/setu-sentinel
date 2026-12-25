@@ -1,11 +1,11 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-24T23:01:44.971278+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-25T05:36:41.796499+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
-- **Portals Evaluated:** 38 (34 Online, 4 Offline)
-- **Total Links Discovered Across Homepages:** 2528
-- **Sampled Links Audited with Chromium TLS:** 2161
-- **Verified Working Links:** 2012 (HTTP 200/203/301/302)
+- **Portals Evaluated:** 38 (33 Online, 5 Offline)
+- **Total Links Discovered Across Homepages:** 2467
+- **Sampled Links Audited with Chromium TLS:** 2100
+- **Verified Working Links:** 1951 (HTTP 200/203/301/302)
 - **Confirmed Broken Links (True 404/5xx):** 149
 
 ---
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | **National Portal of India** | Central | ✅ UP | 14 | 14 | 14 | 0 | 70/100 | 0/100 | **61.0** |
 | **DigiLocker** | Central | ✅ UP | 30 | 30 | 30 | 0 | 70/100 | 0/100 | **61.0** |
-| **UMANG** | Central | ✅ UP | 27 | 27 | 26 | 1 | 70/100 | 0/100 | **60.2** |
+| **UMANG** | Central | ✅ UP | 28 | 28 | 27 | 1 | 70/100 | 0/100 | **60.2** |
 | **eCourts** | Judiciary | ✅ UP | 49 | 49 | 48 | 1 | 70/100 | 1/100 | **60.5** |
 | **Income Tax e-Filing** | Central | ✅ UP | 113 | 113 | 112 | 1 | 70/100 | 0/100 | **60.2** |
 | **Passport Seva** | Central | ✅ UP | 7 | 7 | 7 | 0 | 70/100 | 0/100 | **61.0** |
@@ -24,7 +24,7 @@
 | **Rajasthan SSO** | State | ✅ UP | 8 | 8 | 8 | 0 | 70/100 | 0/100 | **61.0** |
 | **e-Mitra Rajasthan** | State | ✅ UP | 28 | 28 | 28 | 0 | 70/100 | 9/100 | **63.7** |
 | **Jan Soochna Portal** | State | ✅ UP | 19 | 19 | 19 | 0 | 70/100 | 43/100 | **73.9** |
-| **MyGov** | Central | ✅ UP | 244 | 244 | 243 | 1 | 70/100 | 0/100 | **60.2** |
+| **MyGov** | Central | ✅ UP | 219 | 219 | 218 | 1 | 70/100 | 0/100 | **60.2** |
 | **UIDAI (Aadhaar)** | Central | ✅ UP | 35 | 35 | 27 | 8 | 70/100 | 4/100 | **55.8** |
 | **Jan Aadhaar Rajasthan** | State | ✅ UP | 89 | 89 | 83 | 6 | 70/100 | 0/100 | **56.2** |
 | **GeM (Govt e-Marketplace)** | Central | ✅ UP | 198 | 137 | 131 | 6 | 0/100 | 31/100 | **44.5** |
@@ -40,18 +40,18 @@
 | **e-District UP** | State | ✅ UP | 67 | 67 | 63 | 4 | 0/100 | 100/100 | **66.8** |
 | **Mee Seva (Andhra Pradesh)** | State | ❌ DOWN | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **21.0** |
 | **Mee Seva (Telangana)** | State | ✅ UP | 15 | 15 | 14 | 1 | 45/100 | 0/100 | **52.7** |
-| **Digital Gujarat** | State | ✅ UP | 49 | 49 | 48 | 1 | 42/100 | 60/100 | **69.8** |
+| **Digital Gujarat** | State | ❌ DOWN | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **21.0** |
 | **RTPS Bihar** | State | ✅ UP | 333 | 333 | 302 | 31 | 70/100 | 88/100 | **67.4** |
 | **SARAL Haryana** | State | ✅ UP | 37 | 37 | 36 | 1 | 30/100 | 100/100 | **78.2** |
 | **Akshaya Kerala** | State | ✅ UP | 20 | 20 | 19 | 1 | 70/100 | 60/100 | **78.2** |
 | **Tamil Nadu e-Sevai** | State | ✅ UP | 38 | 36 | 29 | 7 | 36/100 | 60/100 | **63.2** |
 | **MP e-District** | State | ✅ UP | 441 | 137 | 134 | 3 | 0/100 | 100/100 | **67.6** |
-| **e-Shram** | Central | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 69/100 | **81.7** |
+| **e-Shram** | Central | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 32/100 | **70.6** |
 | **National Scholarship Portal** | Central | ✅ UP | 49 | 49 | 45 | 4 | 70/100 | 0/100 | **57.8** |
 | **National Career Service** | Central | ✅ UP | 73 | 73 | 70 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 46 | 1 | 70/100 | 0/100 | **60.2** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
-| **Startup India** | Central | ✅ UP | 72 | 72 | 70 | 2 | 70/100 | 30/100 | **68.4** |
+| **Startup India** | Central | ✅ UP | 84 | 84 | 81 | 3 | 70/100 | 30/100 | **67.6** |
 
 ---
 
