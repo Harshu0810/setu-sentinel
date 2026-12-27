@@ -1,12 +1,12 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-27T05:37:05.367053+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-27T13:15:38.729976+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (33 Online, 5 Offline)
-- **Total Links Discovered Across Homepages:** 2457
-- **Sampled Links Audited with Chromium TLS:** 2090
-- **Verified Working Links:** 1940 (HTTP 200/203/301/302)
-- **Confirmed Broken Links (True 404/5xx):** 150
+- **Total Links Discovered Across Homepages:** 2504
+- **Sampled Links Audited with Chromium TLS:** 2137
+- **Verified Working Links:** 1986 (HTTP 200/203/301/302)
+- **Confirmed Broken Links (True 404/5xx):** 151
 
 ---
 
@@ -16,8 +16,8 @@
 |---|---|---|---|---|---|---|---|---|---|
 | **National Portal of India** | Central | ✅ UP | 14 | 14 | 14 | 0 | 70/100 | 0/100 | **61.0** |
 | **DigiLocker** | Central | ✅ UP | 30 | 30 | 30 | 0 | 70/100 | 0/100 | **61.0** |
-| **UMANG** | Central | ✅ UP | 28 | 28 | 27 | 1 | 70/100 | 0/100 | **60.2** |
-| **eCourts** | Judiciary | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 0/100 | **61.0** |
+| **UMANG** | Central | ✅ UP | 27 | 27 | 26 | 1 | 70/100 | 0/100 | **60.2** |
+| **eCourts** | Judiciary | ✅ UP | 49 | 49 | 48 | 1 | 70/100 | 1/100 | **60.5** |
 | **Income Tax e-Filing** | Central | ✅ UP | 113 | 113 | 112 | 1 | 70/100 | 0/100 | **60.2** |
 | **Passport Seva** | Central | ✅ UP | 7 | 7 | 7 | 0 | 70/100 | 0/100 | **61.0** |
 | **Rajasthan State Portal** | State | ✅ UP | 21 | 21 | 17 | 4 | 70/100 | 89/100 | **84.5** |
@@ -47,7 +47,7 @@
 | **Tamil Nadu e-Sevai** | State | ✅ UP | 38 | 36 | 29 | 7 | 36/100 | 60/100 | **63.2** |
 | **MP e-District** | State | ✅ UP | 441 | 137 | 134 | 3 | 0/100 | 100/100 | **67.6** |
 | **e-Shram** | Central | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 32/100 | **70.6** |
-| **National Scholarship Portal** | Central | ✅ UP | 49 | 49 | 44 | 5 | 70/100 | 1/100 | **57.3** |
+| **National Scholarship Portal** | Central | ✅ UP | 49 | 49 | 44 | 5 | 70/100 | 0/100 | **57.0** |
 | **National Career Service** | Central | ✅ UP | 74 | 74 | 71 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 46 | 1 | 70/100 | 0/100 | **60.2** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
