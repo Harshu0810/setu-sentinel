@@ -1,11 +1,11 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-29T15:14:07.102910+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-29T23:37:38.384837+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (33 Online, 5 Offline)
-- **Total Links Discovered Across Homepages:** 2500
-- **Sampled Links Audited with Chromium TLS:** 2133
-- **Verified Working Links:** 1982 (HTTP 200/203/301/302)
+- **Total Links Discovered Across Homepages:** 2499
+- **Sampled Links Audited with Chromium TLS:** 2132
+- **Verified Working Links:** 1981 (HTTP 200/203/301/302)
 - **Confirmed Broken Links (True 404/5xx):** 151
 
 ---
@@ -16,7 +16,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | **National Portal of India** | Central | ✅ UP | 14 | 14 | 14 | 0 | 70/100 | 0/100 | **61.0** |
 | **DigiLocker** | Central | ✅ UP | 30 | 30 | 30 | 0 | 70/100 | 0/100 | **61.0** |
-| **UMANG** | Central | ✅ UP | 28 | 28 | 27 | 1 | 70/100 | 0/100 | **60.2** |
+| **UMANG** | Central | ✅ UP | 27 | 27 | 26 | 1 | 70/100 | 0/100 | **60.2** |
 | **eCourts** | Judiciary | ✅ UP | 49 | 49 | 48 | 1 | 70/100 | 1/100 | **60.5** |
 | **Income Tax e-Filing** | Central | ✅ UP | 113 | 113 | 112 | 1 | 70/100 | 0/100 | **60.2** |
 | **Passport Seva** | Central | ✅ UP | 7 | 7 | 7 | 0 | 70/100 | 0/100 | **61.0** |
@@ -25,7 +25,7 @@
 | **e-Mitra Rajasthan** | State | ✅ UP | 28 | 28 | 28 | 0 | 70/100 | 9/100 | **63.7** |
 | **Jan Soochna Portal** | State | ✅ UP | 19 | 19 | 19 | 0 | 70/100 | 43/100 | **73.9** |
 | **MyGov** | Central | ✅ UP | 243 | 243 | 242 | 1 | 70/100 | 0/100 | **60.2** |
-| **UIDAI (Aadhaar)** | Central | ✅ UP | 35 | 35 | 26 | 9 | 70/100 | 4/100 | **55.0** |
+| **UIDAI (Aadhaar)** | Central | ✅ UP | 35 | 35 | 26 | 9 | 70/100 | 0/100 | **53.8** |
 | **Jan Aadhaar Rajasthan** | State | ✅ UP | 89 | 89 | 83 | 6 | 70/100 | 0/100 | **56.2** |
 | **GeM (Govt e-Marketplace)** | Central | ✅ UP | 198 | 137 | 131 | 6 | 0/100 | 31/100 | **44.5** |
 | **RTU Kota** | Education | ✅ UP | 2 | 2 | 2 | 0 | 70/100 | 0/100 | **61.0** |
