@@ -1,12 +1,12 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2026-12-29T02:00:06.576089+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2026-12-29T15:14:07.102910+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (33 Online, 5 Offline)
-- **Total Links Discovered Across Homepages:** 2452
-- **Sampled Links Audited with Chromium TLS:** 2085
-- **Verified Working Links:** 1939 (HTTP 200/203/301/302)
-- **Confirmed Broken Links (True 404/5xx):** 146
+- **Total Links Discovered Across Homepages:** 2500
+- **Sampled Links Audited with Chromium TLS:** 2133
+- **Verified Working Links:** 1982 (HTTP 200/203/301/302)
+- **Confirmed Broken Links (True 404/5xx):** 151
 
 ---
 
@@ -47,7 +47,7 @@
 | **Tamil Nadu e-Sevai** | State | ✅ UP | 38 | 36 | 29 | 7 | 36/100 | 60/100 | **63.2** |
 | **MP e-District** | State | ✅ UP | 441 | 137 | 134 | 3 | 0/100 | 100/100 | **67.6** |
 | **e-Shram** | Central | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 32/100 | **70.6** |
-| **National Scholarship Portal** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
+| **National Scholarship Portal** | Central | ✅ UP | 48 | 48 | 43 | 5 | 70/100 | 0/100 | **57.0** |
 | **National Career Service** | Central | ✅ UP | 74 | 74 | 71 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 46 | 1 | 70/100 | 0/100 | **60.2** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
