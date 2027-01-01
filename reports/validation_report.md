@@ -1,11 +1,11 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2027-01-01T06:19:03.761639+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2027-01-01T15:11:30.940640+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (33 Online, 5 Offline)
-- **Total Links Discovered Across Homepages:** 2468
-- **Sampled Links Audited with Chromium TLS:** 2101
-- **Verified Working Links:** 1950 (HTTP 200/203/301/302)
+- **Total Links Discovered Across Homepages:** 2493
+- **Sampled Links Audited with Chromium TLS:** 2126
+- **Verified Working Links:** 1975 (HTTP 200/203/301/302)
 - **Confirmed Broken Links (True 404/5xx):** 151
 
 ---
@@ -18,13 +18,13 @@
 | **DigiLocker** | Central | ✅ UP | 31 | 31 | 31 | 0 | 70/100 | 0/100 | **61.0** |
 | **UMANG** | Central | ✅ UP | 28 | 28 | 27 | 1 | 70/100 | 0/100 | **60.2** |
 | **eCourts** | Judiciary | ✅ UP | 49 | 49 | 48 | 1 | 70/100 | 1/100 | **60.5** |
-| **Income Tax e-Filing** | Central | ✅ UP | 113 | 113 | 112 | 1 | 70/100 | 0/100 | **60.2** |
+| **Income Tax e-Filing** | Central | ✅ UP | 112 | 112 | 111 | 1 | 70/100 | 0/100 | **60.2** |
 | **Passport Seva** | Central | ✅ UP | 7 | 7 | 7 | 0 | 70/100 | 0/100 | **61.0** |
 | **Rajasthan State Portal** | State | ✅ UP | 21 | 21 | 17 | 4 | 70/100 | 89/100 | **84.5** |
 | **Rajasthan SSO** | State | ✅ UP | 8 | 8 | 8 | 0 | 70/100 | 0/100 | **61.0** |
 | **e-Mitra Rajasthan** | State | ✅ UP | 28 | 28 | 28 | 0 | 70/100 | 9/100 | **63.7** |
 | **Jan Soochna Portal** | State | ✅ UP | 19 | 19 | 19 | 0 | 70/100 | 43/100 | **73.9** |
-| **MyGov** | Central | ✅ UP | 209 | 209 | 208 | 1 | 70/100 | 0/100 | **60.2** |
+| **MyGov** | Central | ✅ UP | 235 | 235 | 234 | 1 | 70/100 | 0/100 | **60.2** |
 | **UIDAI (Aadhaar)** | Central | ✅ UP | 36 | 36 | 27 | 9 | 70/100 | 4/100 | **55.0** |
 | **Jan Aadhaar Rajasthan** | State | ✅ UP | 89 | 89 | 83 | 6 | 70/100 | 0/100 | **56.2** |
 | **GeM (Govt e-Marketplace)** | Central | ✅ UP | 198 | 137 | 131 | 6 | 0/100 | 31/100 | **44.5** |
@@ -46,7 +46,7 @@
 | **Akshaya Kerala** | State | ✅ UP | 20 | 20 | 19 | 1 | 70/100 | 60/100 | **78.2** |
 | **Tamil Nadu e-Sevai** | State | ✅ UP | 38 | 36 | 29 | 7 | 36/100 | 60/100 | **63.2** |
 | **MP e-District** | State | ✅ UP | 441 | 137 | 134 | 3 | 0/100 | 100/100 | **67.6** |
-| **e-Shram** | Central | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 69/100 | **81.7** |
+| **e-Shram** | Central | ✅ UP | 1 | 1 | 1 | 0 | 70/100 | 32/100 | **70.6** |
 | **National Scholarship Portal** | Central | ✅ UP | 48 | 48 | 43 | 5 | 70/100 | 0/100 | **57.0** |
 | **National Career Service** | Central | ✅ UP | 74 | 74 | 71 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 46 | 1 | 70/100 | 0/100 | **60.2** |
