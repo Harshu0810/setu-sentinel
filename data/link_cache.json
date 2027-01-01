@@ -31467,13 +31467,13 @@
     "status_code": 200,
     "is_broken": false,
     "reason": "OK",
-    "last_checked": 1798175797.3596282
+    "last_checked": 1798783224.746647
   },
   "https://innovateindia.mygov.in/ai-consultation/": {
     "status_code": 200,
     "is_broken": false,
     "reason": "OK",
-    "last_checked": 1798175797.3596282
+    "last_checked": 1798783224.746647
   },
   "https://gujarat.mygov.in/task/vibrant-gujarat-global-summit-2027-photography-contest": {
     "status_code": 200,
@@ -31648,5 +31648,47 @@
     "is_broken": false,
     "reason": "OK",
     "last_checked": 1798759232.485376
+  },
+  "https://www.mygov.in/task/nusrl-cpf-cybersecurity-reel-making-competition": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798783224.746647
+  },
+  "https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in/task/nusrl-cpf-cybersecurity-reel-making-competition": {
+    "status_code": 400,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798783224.746647
+  },
+  "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/design-logo-and-create-tagline-csir-nidsa": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798783224.746647
+  },
+  "https://www.facebook.com/sharer/sharer.php?u=https://www.mygov.in/task/design-logo-and-create-tagline-csir-nidsa": {
+    "status_code": 400,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798783224.746647
+  },
+  "https://quiz.mygov.in/quiz/siddha-for-one-health-siddha-day-quiz": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798783224.746647
+  },
+  "https://www.mygov.in/task/design-logo-and-create-tagline-csir-nidsa": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798783224.746647
+  },
+  "https://twitter.com/intent/tweet?url=https://www.mygov.in/task/nusrl-cpf-cybersecurity-reel-making-competition": {
+    "status_code": 200,
+    "is_broken": false,
+    "reason": "OK",
+    "last_checked": 1798783224.746647
   }
 }
