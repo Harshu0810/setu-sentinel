@@ -1,11 +1,11 @@
 # 🛡️ Setu Sentinel — Validation & Verification Report
-**Generated:** 2027-01-02T05:52:39.557472+00:00 | **Target Portals:** 38 | **Independent Audit**
+**Generated:** 2027-01-02T13:38:58.290277+00:00 | **Target Portals:** 38 | **Independent Audit**
 
 ## 📊 Executive Audit Summary
 - **Portals Evaluated:** 38 (33 Online, 5 Offline)
-- **Total Links Discovered Across Homepages:** 2508
-- **Sampled Links Audited with Chromium TLS:** 2141
-- **Verified Working Links:** 1989 (HTTP 200/203/301/302)
+- **Total Links Discovered Across Homepages:** 2469
+- **Sampled Links Audited with Chromium TLS:** 2102
+- **Verified Working Links:** 1950 (HTTP 200/203/301/302)
 - **Confirmed Broken Links (True 404/5xx):** 152
 
 ---
@@ -14,7 +14,7 @@
 
 | Portal Name | Category | Uptime | Links Discovered | Links Audited | Working Links | Broken Links | WCAG Score | Hindi Score | Composite Score |
 |---|---|---|---|---|---|---|---|---|---|
-| **National Portal of India** | Central | ✅ UP | 14 | 14 | 14 | 0 | 70/100 | 0/100 | **61.0** |
+| **National Portal of India** | Central | ✅ UP | 14 | 14 | 13 | 1 | 70/100 | 0/100 | **60.2** |
 | **DigiLocker** | Central | ✅ UP | 31 | 31 | 31 | 0 | 70/100 | 0/100 | **61.0** |
 | **UMANG** | Central | ✅ UP | 28 | 28 | 27 | 1 | 70/100 | 0/100 | **60.2** |
 | **eCourts** | Judiciary | ✅ UP | 49 | 49 | 48 | 1 | 70/100 | 1/100 | **60.5** |
@@ -24,7 +24,7 @@
 | **Rajasthan SSO** | State | ✅ UP | 8 | 8 | 8 | 0 | 70/100 | 0/100 | **61.0** |
 | **e-Mitra Rajasthan** | State | ✅ UP | 28 | 28 | 28 | 0 | 70/100 | 9/100 | **63.7** |
 | **Jan Soochna Portal** | State | ✅ UP | 19 | 19 | 19 | 0 | 70/100 | 43/100 | **73.9** |
-| **MyGov** | Central | ✅ UP | 238 | 238 | 237 | 1 | 70/100 | 0/100 | **60.2** |
+| **MyGov** | Central | ✅ UP | 211 | 211 | 210 | 1 | 70/100 | 0/100 | **60.2** |
 | **UIDAI (Aadhaar)** | Central | ✅ UP | 36 | 36 | 27 | 9 | 70/100 | 4/100 | **55.0** |
 | **Jan Aadhaar Rajasthan** | State | ✅ UP | 89 | 89 | 83 | 6 | 70/100 | 0/100 | **56.2** |
 | **GeM (Govt e-Marketplace)** | Central | ✅ UP | 198 | 137 | 131 | 6 | 0/100 | 31/100 | **44.5** |
@@ -51,7 +51,7 @@
 | **National Career Service** | Central | ✅ UP | 74 | 74 | 71 | 3 | 70/100 | 0/100 | **58.6** |
 | **Swachh Bharat Mission** | Central | ✅ UP | 47 | 47 | 46 | 1 | 70/100 | 0/100 | **60.2** |
 | **Skill India** | Central | ✅ UP | 0 | 0 | 0 | 0 | 70/100 | 0/100 | **61.0** |
-| **Startup India** | Central | ✅ UP | 84 | 84 | 81 | 3 | 70/100 | 30/100 | **67.6** |
+| **Startup India** | Central | ✅ UP | 72 | 72 | 70 | 2 | 70/100 | 30/100 | **68.4** |
 
 ---
 
